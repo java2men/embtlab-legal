@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — Помощник кроссвордов</title>
+    <style>
+        :root {
+            --bg-color: #faf8fc;
+            --card-bg: #ffffff;
+            --text-main: #1c1b1f;
+            --text-muted: #5a5566;
+            --accent: #6750a4;
+            --code-bg: rgba(103, 80, 164, 0.1);
+            --border: #e4dff0;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #121016;
+                --card-bg: #1b1822;
+                --text-main: #e6e1e5;
+                --text-muted: #b0a9bc;
+                --accent: #d0bcff;
+                --code-bg: rgba(208, 188, 255, 0.12);
+                --border: #302b3b;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px 16px 48px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px 24px;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 1.6rem;
+            line-height: 1.3;
+            color: var(--accent);
+        }
+
+        .date {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h2 {
+            margin-top: 28px;
+            margin-bottom: 10px;
+            font-size: 1.15rem;
+            color: var(--text-main);
+        }
+
+        p {
+            margin: 0 0 12px;
+        }
+
+        ul {
+            margin: 0 0 14px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.88em;
+            background: var(--code-bg);
+            color: var(--accent);
+            padding: 2px 6px;
+            border-radius: 6px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 12px 10px 32px;
+                font-size: 15px;
+            }
+            .container {
+                padding: 20px 16px;
+                border-radius: 12px;
+            }
+            h1 {
+                font-size: 1.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Политика конфиденциальности приложения «Помощник кроссвордов»</h1>
+        <div class="date">Дата вступления в силу: 18 декабря 2026 г.</div>
+
+        <p>
+            Настоящая Политика конфиденциальности описывает, какие данные обрабатывает мобильное приложение
+            <strong>«Помощник кроссвордов»</strong> (пакеты <code>ru.embtlab.crosswordhelper</code> и <code>ru.embtlab.crosswordhelper.play</code>),
+            разработанное <strong>EmbtLab</strong> (далее — «Разработчик»).
+        </p>
+
+        <h2>1. Общие положения</h2>
+        <p>
+            Приложение «Помощник кроссвордов» предназначено для поиска слов по маске и описанию, подбора анаграмм
+            и слов из набора букв, а также помощи в игре «5 букв». Приложение не требует регистрации и создания учётной записи.
+        </p>
+
+        <h2>2. Данные, которые хранятся локально на устройстве</h2>
+        <p>
+            Встроенная база слов и толкований (SQLite / Room) хранится и работает полностью локально на вашем устройстве —
+            вводимые буквы, маски и поисковые запросы <strong>не передаются на серверы Разработчика</strong>.
+        </p>
+        <p>
+            Выбранные настройки приложения (тема оформления, цветовая палитра, режим встроенной клавиатуры) сохраняются
+            локально в хранилище <code>DataStore</code> и могут участвовать в стандартном резервном копировании Android.
+            При удалении приложения или очистке его данных в настройках системы эти настройки полностью удаляются.
+        </p>
+
+        <h2>3. Разрешения устройства</h2>
+        <ul>
+            <li>
+                <strong>Доступ в интернет и проверка состояния сети
+                (<code>android.permission.INTERNET</code>, <code>android.permission.ACCESS_NETWORK_STATE</code>):</strong>
+                используются в публикациях для магазинов приложений исключительно для загрузки рекламных объявлений
+                и отправки обезличенной аналитики сбоев. Основной поиск слов по словарю работает полностью офлайн.
+            </li>
+        </ul>
+
+        <h2>4. Сторонние сервисы аналитики и рекламы</h2>
+        <p>
+            Для улучшения стабильности работы приложения и обеспечения его бесплатного распространения в Приложении
+            используются сторонние программные модули (SDK), которые могут автоматически собирать обезличенные
+            технические данные (модель устройства, версию ОС, рекламный идентификатор устройства Advertising ID,
+            IP-адрес, сведения о сбоях и взаимодействии с интерфейсом):
+        </p>
+        <ul>
+            <li>
+                <strong>Яндекс Метрика для приложений (AppMetrica)</strong> — сервис аналитики и диагностики сбоев (ООО «Яндекс»).
+                Используется для анализа работы функций приложения и исправления ошибок.<br>
+                Политика конфиденциальности Яндекса:
+                <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">https://yandex.ru/legal/confidential/</a>
+            </li>
+            <li>
+                <strong>Рекламная сеть Яндекса (Yandex Mobile Ads)</strong> — сервис показа рекламных объявлений (ООО «Яндекс»).<br>
+                Политика конфиденциальности Яндекса:
+                <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">https://yandex.ru/legal/confidential/</a>
+            </li>
+        </ul>
+        <p>
+            Пользователь может ограничить использование рекламного идентификатора или сбросить его в настройках
+            своего Android-устройства (раздел «Google» → «Реклама» или «Конфиденциальность»).
+        </p>
+
+        <h2>5. Конфиденциальность детей</h2>
+        <p>
+            Приложение не предназначено для сбора персональных данных детей младше 13 лет. Разработчик сознательно
+            не собирает личную информацию от несовершеннолетних пользователей.
+        </p>
+
+        <h2>6. Изменения в Политике конфиденциальности</h2>
+        <p>
+            Разработчик оставляет за собой право обновлять настоящую Политику конфиденциальности. Актуальная версия
+            всегда доступна по постоянной ссылке в настройках приложения и на странице приложения в магазине приложений.
+        </p>
+
+        <h2>7. Контактная информация</h2>
+        <p>
+            По всем вопросам, связанным с работой приложения и конфиденциальностью данных, вы можете связаться
+            с Разработчиком по электронной почте: <a href="mailto:embtlab@yandex.ru">embtlab@yandex.ru</a>.
+        </p>
+
+        <div class="footer">© 2026 EmbtLab. Все права защищены.</div>
+    </main>
+</body>
+</html>
